@@ -10,7 +10,7 @@ const options = {
     },
     servers: [
       {
-        url: 'http://job-tracker-api-jc5e.onrender.com',
+        url: 'https://job-tracker-api-jc5e.onrender.com',
       },
     ],
     components: {
